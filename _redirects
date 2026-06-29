@@ -1,0 +1,3 @@
+# Fallback redirects (in case netlify.toml isn't read)
+/bein  /.netlify/functions/bein  200
+/bein/* /.netlify/functions/bein  200
